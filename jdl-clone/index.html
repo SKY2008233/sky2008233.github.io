@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>京东物流 省心高效|技术驱动_快递物流双服务,助力千万家企业降本增效</title>
+<meta name="description" content="京东物流是中国领先的综合快递物流公司,无论是日常个人寄快递、大规模物流运输,还是专业的大件物流货运,均能从容应对。客服专线950616,7*24小时服务。">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ 顶部黑色通栏 ============ -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <a href="#" class="topbar__link">集团网站 <svg class="caret" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" /></svg></a>
+    <a href="#" class="topbar__link">简体中文 <svg class="caret" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" /></svg></a>
+    <a href="#" class="topbar__link">登录</a>
+  </div>
+</div>
+
+<!-- ============ 主导航 ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo" aria-label="京东物流">
+      <img src="assets/logo.png" alt="京东物流 JDL">
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#" class="nav__item is-active">首页</a>
+      <a href="#services" class="nav__item">服务与产品</a>
+      <a href="#solutions" class="nav__item">解决方案</a>
+      <a href="#network" class="nav__item">服务支持</a>
+      <a href="#news" class="nav__item">可持续发展</a>
+      <a href="#footer" class="nav__item">关于京东物流</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 首屏 ============ -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <h1 class="hero__title">助力企业降本增效<br>一体化供应链解决方案专家</h1>
+    </div>
+  </section>
+
+  <!-- ============ 查询 / 快捷入口 ============ -->
+  <div class="container">
+    <div class="quickbar">
+      <div class="track">
+        <form class="track__field" id="trackForm" autocomplete="off">
+          <svg class="track__icon" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>
+          <input id="trackInput" type="text" placeholder="请输入运单号或包裹号" aria-label="运单号">
+          <button type="submit" class="track__btn">查快递</button>
+        </form>
+      </div>
+      <div class="quick">
+        <a href="#" class="quick__item">
+          <span class="quick__badge">寄件新客力</span>
+          <img src="assets/icon-send.png" alt="" class="quick__icon">
+          <span class="quick__label">我要寄件</span>
+        </a>
+        <a href="#" class="quick__item">
+          <img src="assets/icon-aging.png" alt="" class="quick__icon">
+          <span class="quick__label">运费&amp;时效查询</span>
+        </a>
+        <a href="#" class="quick__item">
+          <img src="assets/icon-serve.png" alt="" class="quick__icon">
+          <span class="quick__label">服务范围</span>
+        </a>
+        <a href="#" class="quick__item">
+          <img src="assets/icon-network.png" alt="" class="quick__icon">
+          <span class="quick__label">网点查询</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 面向丰富场景的物流服务 ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="sec-title"><i></i>面向丰富场景的物流服务<i></i></h2>
+
+      <div class="tabs-wrap">
+        <button class="tabs-arrow tabs-arrow--prev" id="tabPrev" aria-label="上一组">
+          <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+
+        <div class="tabs" id="tabs">
+          <button class="tab is-active" data-tab="0">
+            <img src="assets/tab-warehouse.png" alt="" class="tab__icon">
+            <span class="tab__label">快递快运服务</span>
+          </button>
+          <button class="tab" data-tab="1">
+            <img src="assets/tab-bulky.png" alt="" class="tab__icon">
+            <span class="tab__label">大件服务</span>
+          </button>
+          <button class="tab" data-tab="2">
+            <img src="assets/tab-send.png" alt="" class="tab__icon">
+            <span class="tab__label">送仓服务</span>
+          </button>
+          <button class="tab" data-tab="3">
+            <img src="assets/tab-cold.png" alt="" class="tab__icon">
+            <span class="tab__label">冷链服务</span>
+          </button>
+        </div>
+
+        <button class="tabs-arrow tabs-arrow--next" id="tabNext" aria-label="下一组">
+          <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <div class="panel" data-panel="0">
+        <h3 class="panel__title">快递快运服务</h3>
+        <p class="panel__desc">向企业及个人客户提供安全可靠、时效领先、专业贴心的快递及快运服务。<br>以及在此基础上的多种增值服务。</p>
+        <div class="panel__card">
+          <div class="pcard__head">
+            <span class="pcard__head-icon">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.2"/><path d="M3.5 20c0-3.4 2.5-5.6 5.5-5.6s5.5 2.2 5.5 5.6"/><path d="M16 6.5a3 3 0 010 5.6"/><path d="M18 20c0-2.6-1-4.2-2.6-5"/></svg>
+            </span>
+            <span class="pcard__head-text">产品服务</span>
+          </div>
+          <div class="pcard__cols">
+            <div class="pcol">
+              <h4>快递</h4>
+              <a href="#">京东特快</a>
+              <a href="#">京东标快</a>
+              <a href="#">增值服务</a>
+              <a href="#" class="pcol__more">查看更多</a>
+            </div>
+            <div class="pcol">
+              <h4>快运</h4>
+              <a href="#">重货标快</a>
+              <a href="#">整车直达</a>
+              <a href="#">增值服务</a>
+            </div>
+          </div>
+          <img src="assets/truck.png" alt="京东快递车辆" class="pcard__truck">
+        </div>
+        <a href="#" class="btn-consult">立即咨询 <span>&gt;</span></a>
+      </div>
+
+      <div class="panel" data-panel="1" hidden>
+        <h3 class="panel__title">大件服务</h3>
+        <p class="panel__desc">面向企业及个人客户的一站式大件仓储、运输、配送及安装服务。</p>
+        <div class="panel__card">
+          <div class="pcard__head">
+            <span class="pcard__head-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 8l8-4 8 4v9l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v9"/></svg>
+            </span>
+            <span class="pcard__head-text">服务能力</span>
+          </div>
+          <div class="pcard__cols">
+            <div class="pcol">
+              <h4>大件运配</h4>
+              <a href="#">大件运配服务</a>
+              <a href="#">大件家居</a>
+              <a href="#">送装一体</a>
+              <a href="#" class="pcol__more">查看更多</a>
+            </div>
+            <div class="pcol">
+              <h4>仓配</h4>
+              <a href="#">大件仓储</a>
+              <a href="#">预约配送</a>
+              <a href="#">逆向取件</a>
+            </div>
+          </div>
+          <img src="assets/p-03.png" alt="大件服务" class="pcard__truck pcard__truck--alt">
+        </div>
+        <a href="#" class="btn-consult">立即咨询 <span>&gt;</span></a>
+      </div>
+
+      <div class="panel" data-panel="2" hidden>
+        <h3 class="panel__title">送仓服务</h3>
+        <p class="panel__desc">为商家提供从仓到仓、从仓到店的送仓服务，覆盖全国主要仓储节点。</p>
+        <div class="panel__card">
+          <div class="pcard__head">
+            <span class="pcard__head-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5v10a1 1 0 01-1 1H4a1 1 0 01-1-1z"/><path d="M9 20v-6h6v6"/></svg>
+            </span>
+            <span class="pcard__head-text">服务能力</span>
+          </div>
+          <div class="pcard__cols">
+            <div class="pcol">
+              <h4>送仓</h4>
+              <a href="#">商家送仓</a>
+              <a href="#">仓间调拨</a>
+              <a href="#">门店配送</a>
+              <a href="#" class="pcol__more">查看更多</a>
+            </div>
+            <div class="pcol">
+              <h4>增值</h4>
+              <a href="#">预约入仓</a>
+              <a href="#">卸货服务</a>
+              <a href="#">逆向退回</a>
+            </div>
+          </div>
+          <img src="assets/p-05.png" alt="送仓服务" class="pcard__truck pcard__truck--alt">
+        </div>
+        <a href="#" class="btn-consult">立即咨询 <span>&gt;</span></a>
+      </div>
+
+      <div class="panel" data-panel="3" hidden>
+        <h3 class="panel__title">冷链服务</h3>
+        <p class="panel__desc">全流程、全场景的 F2B2C 一站式冷链服务平台，实现对商家与消费终端的安心交付。</p>
+        <div class="panel__card">
+          <div class="pcard__head">
+            <span class="pcard__head-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2v20M3.5 7l17 10M20.5 7l-17 10"/></svg>
+            </span>
+            <span class="pcard__head-text">服务能力</span>
+          </div>
+          <div class="pcard__cols">
+            <div class="pcol">
+              <h4>冷链</h4>
+              <a href="#">仓配一体，全场景覆盖</a>
+              <a href="#">智能温控，全流程可视</a>
+              <a href="#">多地入仓，社会化协同</a>
+              <a href="#" class="pcol__more">查看更多</a>
+            </div>
+            <div class="pcol">
+              <h4>医药</h4>
+              <a href="#">医药零担</a>
+              <a href="#">医药大票</a>
+              <a href="#">医药仓储</a>
+            </div>
+          </div>
+          <img src="assets/p-02.png" alt="冷链服务" class="pcard__truck pcard__truck--alt">
+        </div>
+        <a href="#" class="btn-consult">立即咨询 <span>&gt;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 热门行业解决方案 ============ -->
+  <section class="solutions" id="solutions">
+    <div class="solutions__bg"></div>
+    <div class="container solutions__inner">
+      <h2 class="sec-title sec-title--light"><i></i>热门行业解决方案<i></i></h2>
+      <p class="sec-sub">京东物流完善的服务体系为企业保驾护航</p>
+
+      <div class="solution-copy">
+        <h3 class="solution-copy__title">快消</h3>
+        <p class="solution-copy__desc">为消费品行业客户提供数字化、可视化、智能化的一体解决方案，向客户提供全渠道 E2E 服务，实现供应链升级。</p>
+        <ul class="solution-copy__list">
+          <li>多渠道多场景的供应链服务能力</li>
+          <li>广泛的物流网络覆盖能力</li>
+        </ul>
+      </div>
+
+      <div class="solution-tabs">
+        <a href="#" class="btn-solution">了解更多 <span>&gt;</span></a>
+        <button class="sol-tab">服装</button>
+        <button class="sol-tab">家电</button>
+        <button class="sol-tab is-active">3C</button>
+        <button class="sol-tab">汽车</button>
+        <button class="sol-tab">生鲜</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 物流网络 ============ -->
+  <section class="network" id="network">
+    <div class="container">
+      <h2 class="sec-title"><i></i>物流网络<i></i></h2>
+      <p class="sec-sub">遍布全球的基础设施为物流提供快速稳定、智能可靠的服务</p>
+
+      <div class="network__body">
+        <div class="network__left">
+          <div class="network__caption"><b>6</b> 大网络</div>
+          <p class="network__desc">仓储网络、综合运输网络、最后一公里配送网络、大件网络、冷链物流网络和跨境物流网络</p>
+
+          <div class="stat">
+            <div class="stat__num"><b data-count="3600">3,600</b><span>个</span></div>
+            <p>京东物流已拥有超3600个仓库</p>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><b data-count="3400">3,400</b><span>万平方米</span></div>
+            <p>仓库总管理面积超3400万平方米</p>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><b data-count="25">25</b><span>个</span></div>
+            <p>京东物流海外仓已覆盖全球25个国家和地区</p>
+          </div>
+        </div>
+
+        <div class="network__right">
+          <img src="assets/network-map.png" alt="京东物流全球网络" class="network__globe">
+          <div class="circles">
+            <div class="circle"><img src="assets/icon-earth.png" alt=""><span>全网覆盖</span></div>
+            <div class="circle"><img src="assets/icon-menu.png" alt=""><span>数实融合</span></div>
+            <div class="circle"><img src="assets/icon-chain.png" alt=""><span>全链共生</span></div>
+            <div class="circle"><img src="assets/icon-time.png" alt=""><span>7X24小时服务</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 新闻动态 ============ -->
+  <section class="news" id="news">
+    <div class="container">
+      <h2 class="sec-title"><i></i>新闻动态<i></i></h2>
+
+      <div class="news__body">
+        <div class="news__list">
+          <a href="#" class="news-card">
+            <div class="news-card__thumb">
+              <span class="news-card__tag">新闻</span>
+              <img src="assets/p-04.png" alt="">
+              <span class="news-card__date">2026.11.17</span>
+            </div>
+            <p class="news-card__title">一图看懂！京东物流前三季度经营利润同比增长39.2%</p>
+          </a>
+          <a href="#" class="news-card">
+            <div class="news-card__thumb">
+              <span class="news-card__tag">新闻</span>
+              <img src="assets/p-07.png" alt="">
+              <span class="news-card__date">2026.04.25</span>
+            </div>
+            <p class="news-card__title">一图读懂京东物流2025年ESG报告</p>
+          </a>
+          <a href="#" class="news-card">
+            <div class="news-card__thumb">
+              <span class="news-card__tag">新闻</span>
+              <img src="assets/p-05.png" alt="">
+              <span class="news-card__date">2026.04.23</span>
+            </div>
+            <p class="news-card__title">全球最高标准 京东物流斩获国际软件研发诺贝尔奖</p>
+          </a>
+          <a href="#" class="news-card">
+            <div class="news-card__thumb">
+              <span class="news-card__tag">新闻</span>
+              <img src="assets/p-01.png" alt="">
+              <span class="news-card__date">2025.08.14</span>
+            </div>
+            <p class="news-card__title">服务获权威认可！京东物流旗下 JD Express Investment 获奖</p>
+          </a>
+        </div>
+
+        <div class="news__side">
+          <a href="#" class="news__more">更多新闻 <span>&gt;</span></a>
+          <a href="#" class="news__more">更多活动 <span>&gt;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__contact">
+      <p class="footer__label">联系我们</p>
+      <div class="footer__phone">
+        <svg viewBox="0 0 24 24" class="footer__tel-icon"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
+        <span>950616</span>
+        <span class="footer__divider"></span>
+        <a href="#" class="footer__social" aria-label="微信"></a>
+        <a href="#" class="footer__social" aria-label="微博"></a>
+        <a href="#" class="footer__social" aria-label="抖音"></a>
+      </div>
+    </div>
+
+    <div class="footer__links">
+      <div class="fcol">
+        <h4>更多推荐</h4>
+        <a href="#">京东服务</a>
+        <a href="#">最新资讯</a>
+        <a href="#">航空业务合作</a>
+        <a href="#">商家优惠通道</a>
+      </div>
+      <div class="fcol">
+        <h4>便捷入口</h4>
+        <a href="#">商家工作台</a>
+        <a href="#">电子合同签约</a>
+        <a href="#">意见反馈</a>
+      </div>
+      <div class="fcol">
+        <h4>服务支持</h4>
+        <a href="#">寄快递</a>
+        <a href="#">查快递</a>
+        <a href="#">服务范围查询</a>
+        <a href="#">服务细则</a>
+        <a href="#">物流合作</a>
+      </div>
+      <div class="fcol">
+        <h4>可持续发展</h4>
+        <a href="#">ESG</a>
+        <a href="#">碳足迹计算</a>
+      </div>
+      <div class="fcol">
+        <h4>关于我们</h4>
+        <a href="#">公司介绍</a>
+        <a href="#">新闻公告</a>
+        <a href="#">投资者关系</a>
+        <a href="#">联系我们</a>
+        <a href="#">政企合作</a>
+      </div>
+      <div class="fcol">
+        <h4>友情链接</h4>
+        <a href="#">德邦快递</a>
+        <a href="#">京东企业购</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>2004-2026@京东物流版权所有　<a href="#">投资者关系</a>　<a href="#">Investor Relations</a>　<a href="#">服务细则</a>　<a href="#">个人信息保护规则</a>　<a href="#">营业执照</a>　京公网安备11011502005548号　<a href="#">增值电信业务经营许可证：京ICP备20010510号-7</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ 右侧悬浮 ============ -->
+<aside class="side">
+  <div class="side__group">
+    <a href="#" class="side__item side__item--primary">
+      <img src="assets/side-chat.png" alt="">
+      <span>在线客服</span>
+    </a>
+    <a href="#" class="side__item">
+      <img src="assets/side-tel.png" alt="">
+      <span>电话咨询</span>
+    </a>
+    <a href="#" class="side__item">
+      <img src="assets/side-contact.png" alt="">
+      <span>商务合作</span>
+    </a>
+  </div>
+  <button class="side__top" id="toTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>
+  </button>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
